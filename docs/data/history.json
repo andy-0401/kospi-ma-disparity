@@ -13816,5 +13816,16 @@
 "kosdaq_dd":-37.87,
 "kosdaq_ma50":715.4,
 "kosdaq_disp":106.49
+},
+{
+"date":"2026-12-30",
+"kospi_close":5161.46,
+"kospi_dd":-43.37,
+"kospi_ma50":5269.88,
+"kospi_disp":97.94,
+"kosdaq_close":771.13,
+"kosdaq_dd":-37.11,
+"kosdaq_ma50":715.18,
+"kosdaq_disp":107.82
 }
 ]
